@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nermine Rahali — AI &amp; Telecom Engineer</title>
+<meta name="description" content="Portfolio of Nermine Rahali, Data Science &amp; Telecom engineering student: AI, MLOps, generative AI and 5G.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300&family=Manrope:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/views.css">
+</head>
+<body>
+<div id="curtain"></div>
+
+<header><div class="wrap">
+  <a class="logo" href="#home">Nermine Rahali</a>
+  <nav aria-label="Main">
+    <a href="#home" data-v="home" data-k="n_home"></a>
+    <a href="#work" data-v="work" data-k="n_work"></a>
+    <a href="#about" data-v="about" data-k="n_about"></a>
+    <a href="#contact" data-v="contact" data-k="n_contact"></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language"><button id="b-en">EN</button><button id="b-fr">FR</button></div>
+</div></header>
+
+<main>
+  <section class="view" id="home" hidden style="padding:0">
+    <div class="hero"><canvas id="net" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <div>
+          <h1><span><b>Nermine</b></span><span><b>Rahali</b></span></h1>
+          <p class="role rv" data-k="role"></p>
+          <p class="lead rv" data-k="lead"></p>
+          <div class="btns rv"><a class="btn p" href="#work" data-k="cta1"></a><a class="btn" href="#contact" data-k="cta2"></a></div>
+        </div>
+        <div class="arch" id="photo"></div>
+      </div>
+    </div>
+    <div class="wrap featured"><h2 data-k="sel"></h2><p class="sub" data-k="sel_p"></p><div class="grid" id="feat"></div></div>
+  </section>
+
+  <section class="view" id="work" hidden><div class="wrap">
+    <h2 class="rv" data-k="w_t"></h2><p class="sub rv" data-k="w_p"></p>
+    <div class="filters rv" id="filters"></div><div class="grid" id="all"></div>
+  </div></section>
+
+  <section class="view" id="about" hidden><div class="wrap">
+    <h2 class="rv" data-k="a_t"></h2><p class="sub rv" data-k="bio"></p>
+    <h3 class="rv" data-k="exp_t"></h3><div class="tl rv" id="exp"></div>
+    <h3 class="rv" data-k="sk_t"></h3><div class="skills rv" id="sk"></div>
+    <h3 class="rv" data-k="cert_t"></h3><div class="certs rv" id="cert"></div>
+    <h3 class="rv" data-k="edu_t"></h3><div class="edu rv" id="edu"></div>
+  </div></section>
+
+  <section class="view" id="contact" hidden><div class="wrap contact">
+    <h2 class="rv" data-k="c_t"></h2><p class="sub rv" data-k="c_p"></p>
+    <div class="btns rv" id="links"></div>
+  </div></section>
+</main>
+
+<footer id="foot"></footer>
+<dialog id="dlg"><button class="x" id="dx" aria-label="Close">×</button><div id="dbody"></div></dialog>
+
+<!-- 1. Content (edit these to change what the site says) -->
+<script src="data/translations.js"></script>
+<script src="data/profile.js"></script>
+<script src="data/projects.js"></script>
+<script src="data/experience.js"></script>
+<script src="data/skills.js"></script>
+<!-- 2. Logic (you rarely need to touch these) -->
+<script src="js/utils.js"></script>
+<script src="js/render.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/interactions.js"></script>
+<script src="js/network.js"></script>
+<script src="js/router.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+/* Page frame: header, navigation, language toggle, transition curtain, footer */
+.wrap{max-width:64rem;margin:0 auto;padding:0 1.5rem}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.6rem;padding-bottom:.6rem}
+.logo{font:500 1.25rem var(--serif);text-decoration:none;color:var(--rose)}
+nav{display:flex;gap:.3rem}
+nav a{text-decoration:none;color:var(--muted);font-size:.92rem;padding:.35rem .9rem;border-radius:99px;transition:.25s}
+nav a:hover{color:var(--rose)}
+nav a[aria-current=page]{background:var(--rose-soft);color:var(--rose);font-weight:600}
+.lang{display:flex;border:1px solid var(--gold);border-radius:99px;overflow:hidden}
+.lang button{border:0;background:none;color:var(--ink);font:600 .78rem var(--sans);padding:.3rem .75rem;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--gold);color:#fff}
+#curtain{position:fixed;inset:0;z-index:50;background:var(--rose);border-top:6px solid var(--gold);transform:translateY(100%);pointer-events:none}
+.view{padding:3rem 0 4rem;min-height:80vh}
+footer{padding:2rem 0;text-align:center;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+@media (max-width:760px){header .wrap{flex-wrap:wrap}nav{order:3;width:100%;justify-content:center}}
